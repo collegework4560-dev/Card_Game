@@ -1,0 +1,53 @@
+*{
+  padding:0;
+  margin:0;
+  text-align:center;
+  font-family: 'Poppins', sans-serif;
+  font-weight:bolder;
+}
+body{
+  background-color:#6E1A37;
+  color:#CAAA98;
+}
+h1{
+  font-size:5rem;
+  line-height:4rem;
+  margin-top:5rem;
+  margin-bottom:5rem;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  justify-items: center;
+}
+.cards{
+  height:220px;
+  width:195px;
+  border:5px solid #CAAA98;
+  border-radius:20px;
+  background-image:url(download.jpg);
+  background-size:cover;
+  transition: transform 0.4s;
+  transform-style: preserve-3d;
+  
+}
+.cards:active{
+  opacity:0.75;
+  cursor:pointer;
+  transform:rotateY(180deg);
+  
+}
+
+.movesCounter{
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  font-size:3rem;
+}
+#moves{
+  padding-top : 1rem;
+  padding-bottom: 1rem;
+  font-size:5rem;
+}
+
+
